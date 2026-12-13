@@ -26,6 +26,7 @@
 
 ## 📑 Contents
 
+- [Start here](#start-here)
 - [What's new in 1.1](#-whats-new-in-11)
 - [Installation](#-installation)
 - [How SDD Works with Codex](#-how-sdd-works-with-codex)
@@ -35,6 +36,19 @@
 - [Architecture](#-architecture)
 - [Inspired by](#-inspired-by)
 - [License](#-license)
+
+## Start here
+
+After installing the plugin below, use the workflow that matches the work:
+
+| Work | Begin with | Continue with |
+|---|---|---|
+| Explore a feature or unclear requirement | `brainstorming` | `writing-plans`, then `executing-plans` or `subagent-driven-development` |
+| Investigate a bug | `systematic-debugging` | `test-driven-development` |
+| Execute an existing plan | `executing-plans` | Choose inline, subagent, or Codex execution as appropriate |
+| Review a finished change | `requesting-code-review` | Use `second-opinion` for an independent Codex review |
+
+For the catalog and routing guidance, ask Claude Code to use `using-sspower`. Skills also route automatically as described above; the table is a direct starting point when you already know what you need. Codex is optional for most workflows. Install and log in to the Codex CLI only for `second-opinion` or the Codex engine in SDD.
 
 ---
 
